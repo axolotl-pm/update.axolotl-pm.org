@@ -1,0 +1,15 @@
+{
+    "php_version": "8.4",
+    "base_version": "5.52.0",
+    "build": 2335,
+    "is_dev": false,
+    "channel": "stable",
+    "git_commit": "c74f799cf1bea81e1aadd875a3f87691d438f7a0",
+    "mcpe_version": "1.26.60",
+    "date": 1796463978,
+    "details_url": "https://github.com/axolotl-pm/PocketMine-MP/releases/tag/5.52.0",
+    "download_url": "https://github.com/axolotl-pm/PocketMine-MP/releases/download/5.52.0/PocketMine-MP.phar",
+    "source_url": "https://github.com/axolotl-pm/PocketMine-MP/tree/5.52.0",
+    "build_log_url": "https://github.com/axolotl-pm/PocketMine-MP/actions/runs/47505886473",
+    "php_download_url": "https://github.com/axolotl-pm/PHP-Binaries/releases/tag/pm5-php-8.4-latest"
+}
